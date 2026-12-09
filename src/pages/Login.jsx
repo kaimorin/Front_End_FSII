@@ -1,6 +1,8 @@
 import { useRef, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router'
 import { apiFetch, guardarSesion } from '../api'
+import Boton from '../components/atoms/Boton.jsx'
+import CampoFormulario from '../components/molecules/CampoFormulario.jsx'
 import bannerLogin from '../assets/banner-login.jpg'
 
 // Espera mínima entre intentos de login (protección bruta fuerza en el cliente)
@@ -77,52 +79,30 @@ function Login() {
 
           <form id="formLogin" noValidate onSubmit={ingresar}>
 
-            <div className="campo">
-              <label htmlFor="login-correo">Correo Electrónico</label>
-              <div className="input-con-icono">
-                <input
-                  type="email"
-                  id="login-correo"
-                  autoComplete="email"
-                  placeholder="marisoljimenez@gmail.com"
-                  value={correo}
-                  maxLength={254}
-                  onChange={(e) => setCorreo(e.target.value)}
-                />
-                <span className="icono-campo">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#777" strokeWidth="1.8" aria-hidden="true">
-                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                    <path d="M22 6l-10 7L2 6"></path>
-                  </svg>
-                </span>
-              </div>
-            </div>
+            <CampoFormulario
+              id="login-correo"
+              etiqueta="Correo Electrónico"
+              icono="correo"
+              type="email"
+              autoComplete="email"
+              placeholder="marisoljimenez@gmail.com"
+              value={correo}
+              maxLength={254}
+              onChange={(e) => setCorreo(e.target.value)}
+            />
 
-            <div className="campo">
-              <label htmlFor="login-clave">Contraseña</label>
-              <div className="input-con-icono">
-                <input
-                  type="password"
-                  id="login-clave"
-                  autoComplete="current-password"
-                  placeholder="••••••••••••"
-                  value={clave}
-                  maxLength={100}
-                  onChange={(e) => setClave(e.target.value)}
-                />
-                <span className="icono-campo">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#777" strokeWidth="1.8" aria-hidden="true">
-                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                  </svg>
-                </span>
-              </div>
-              {error && (
-                <span className="error-texto" role="alert" aria-live="polite">
-                  {error}
-                </span>
-              )}
-            </div>
+            <CampoFormulario
+              id="login-clave"
+              etiqueta="Contraseña"
+              icono="candado"
+              type="password"
+              autoComplete="current-password"
+              placeholder="••••••••••••"
+              value={clave}
+              maxLength={100}
+              onChange={(e) => setClave(e.target.value)}
+              error={error}
+            />
 
             <div className="fila-switch">
               <label className="switch">
@@ -132,9 +112,9 @@ function Login() {
               <span className="txt-recuerdame">Recuérdame</span>
             </div>
 
-            <button type="submit" className="btn-ingresar-negro" disabled={cargando}>
+            <Boton type="submit" className="btn-ingresar-negro" disabled={cargando}>
               {cargando ? 'Ingresando…' : 'Ingresar'}
-            </button>
+            </Boton>
 
             <div className="pie-login-registro">
               <p>¿No tienes cuenta? Regístrate <Link to="/registro">aquí</Link></p>

@@ -101,13 +101,13 @@ function Registro(){
           </div>
 
        
-          <div className="fila-dos-campos">
-            <div className="campo">
+          <div className="row">
+            <div className="campo col-12 col-md-6">
               <label htmlFor="reg-nombre">Nombre:</label>
               <input type="text" id="reg-nombre" name="nombre" placeholder="Nombre*"/>
               <span className="error-texto" id="err-nombre">{errores.nombre}</span>
             </div>
-            <div className="campo">
+            <div className="campo col-12 col-md-6">
               <label htmlFor="reg-apellido">Apellido:</label>
               <input type="text" id="reg-apellido" name="apellido" placeholder="Apellido*"/>
               <span className="error-texto" id="err-apellido">{errores.apellido}</span>
@@ -115,8 +115,8 @@ function Registro(){
           </div>
 
      
-          <div className="fila-dos-campos">
-            <div className="campo">
+          <div className="row">
+            <div className="campo col-12 col-md-6">
               <label htmlFor="reg-telefono">Numero tel:</label>
               <div className="input-prefijo-tel">
                 <span className="prefijo">+56 9</span>
@@ -124,7 +124,7 @@ function Registro(){
               </div>
               <span className="error-texto" id="err-telefono">{errores.telefono}</span>
             </div>
-            <div className="campo">
+            <div className="campo col-12 col-md-6">
               <label htmlFor="reg-rut">RUT:</label>
               <input type="text" id="reg-rut" name="rut" placeholder="12.345.678-9*"/>
               <span className="error-texto" id="err-rut">{errores.rut}</span>
@@ -132,13 +132,13 @@ function Registro(){
           </div>
 
   
-          <div className="fila-dos-campos">
-            <div className="campo">
+          <div className="row">
+            <div className="campo col-12 col-md-6">
               <label htmlFor="clave">Contraseña:</label>
               <input type="password" id="clave" name="clave" placeholder="**************"/>
               <span className="error-texto" id="err-clave">{errores.clave}</span>
             </div>
-            <div className="campo">
+            <div className="campo col-12 col-md-6">
               <label htmlFor="repetirClave">Repetir Contraseña:</label>
               <input type="password" id="repetirClave" name="repetir" placeholder="**************"/>
               <span className="error-texto" id="err-repetir">{errores.repetir}</span>

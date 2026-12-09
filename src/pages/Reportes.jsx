@@ -45,19 +45,25 @@ function Reportes() {
 
       {error && <p className="msg-admin-error">{error}</p>}
 
-      <section className="grid-metricas">
-        <div className="tarjeta-metrica">
+      <section className="row g-4 mb-5">
+        <div className="col-12 col-sm-6 col-lg">
+<div className="tarjeta-metrica h-100">
           <span className="label-metrica">Ingresos del Mes</span>
           <span className="valor-metrica">{dinero(ingresosMes)}</span>
         </div>
-        <div className="tarjeta-metrica">
+</div>
+        <div className="col-12 col-sm-6 col-lg">
+<div className="tarjeta-metrica h-100">
           <span className="label-metrica">Pagos Realizados</span>
           <span className="valor-metrica">{pagadas.length}</span>
         </div>
-        <div className="tarjeta-metrica">
+</div>
+        <div className="col-12 col-sm-6 col-lg">
+<div className="tarjeta-metrica h-100">
           <span className="label-metrica">Pendientes de Pago</span>
           <span className="valor-metrica">{pendientes}</span>
         </div>
+</div>
       </section>
 
       <section className="seccion-tabla-admin">

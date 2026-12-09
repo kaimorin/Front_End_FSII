@@ -1,9 +1,9 @@
 // dependencies
 import { Navigate, Route, Routes } from 'react-router'
 // layouts
-import Layout from './components/Layout.jsx'
-import LayoutReserva from './components/LayoutReserva.jsx'
-import LayoutAdmin from './components/LayoutAdmin.jsx'
+import Layout from './components/templates/Layout.jsx'
+import LayoutReserva from './components/templates/LayoutReserva.jsx'
+import LayoutAdmin from './components/templates/LayoutAdmin.jsx'
 // pages públicas
 import Home from './pages/Home.jsx'
 import Login from './pages/Login.jsx'

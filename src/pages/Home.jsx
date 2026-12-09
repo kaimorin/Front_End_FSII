@@ -43,8 +43,9 @@ function Home() {
         <p>Elige un servicio que se adapte a tus objetivos.</p>
       </div>
 
-      <div className="servicios-grid">
-        <article className="tarjeta-servicio">
+      <div className="row g-4">
+        <div className="col-12 col-md-6 col-lg-4">
+<article className="tarjeta-servicio h-100">
           <div className="img-servicio">
             <img src={fotoPeso} alt="Control de peso"/>
           </div>
@@ -52,8 +53,10 @@ function Home() {
           <p>Hábitos sostenibles para composición corporal y bienestar.</p>
           <Link to="/reserva/datos" className="btn-detalle">Detalles</Link>
         </article>
+</div>
 
-        <article className="tarjeta-servicio">
+        <div className="col-12 col-md-6 col-lg-4">
+<article className="tarjeta-servicio h-100">
           <div className="img-servicio">
             <img src={fotoInfantil} alt="Nutrición infantil"/>
           </div>
@@ -61,8 +64,10 @@ function Home() {
           <p>Hábitos saludables para niños y niñas desde los 5 años.</p>
           <Link to="/reserva/datos" className="btn-detalle">Detalles</Link>
         </article>
+</div>
 
-        <article className="tarjeta-servicio">
+        <div className="col-12 col-md-6 col-lg-4">
+<article className="tarjeta-servicio h-100">
           <div className="img-servicio">
             <img src={fotoDeporte} alt="Nutrición deportiva"/>
           </div>
@@ -70,6 +75,7 @@ function Home() {
           <p>Rendimiento, recuperación e hidratación con pauta personalizada.</p>
           <Link to="/reserva/datos" className="btn-detalle">Detalles</Link>
         </article>
+</div>
       </div>
     </section>
     <div className="linea-division"></div>
@@ -82,30 +88,36 @@ function Home() {
       <div className="carrusel">
         <button type="button" className="btn-flecha" id="btn-ant">&#8249;</button>
 
-        <div className="grid-profesionales">
-          <article className="tarjeta-pro">
+        <div className="row g-4">
+          <div className="col-12 col-md-6 col-lg-4">
+<article className="tarjeta-pro h-100">
             <div className="avatar-pro">
               <img src={fotoMaria} alt="Maria De Judas"/>
             </div>
             <h4>Maria De Judas</h4>
             <p>Especialista en nutrición deportiva y recomposición corporal. Su enfoque se centra en crear hábitos sostenibles y planes de alimentación que mejoran el rendimiento físico sin dietas restrictivas.</p>
           </article>
+</div>
 
-          <article className="tarjeta-pro">
+          <div className="col-12 col-md-6 col-lg-4">
+<article className="tarjeta-pro h-100">
             <div className="avatar-pro">
               <img src={fotoMaximo} alt="Maximo Tul'Onazo"/>
             </div>
             <h4>Maximo Tul´Onazo</h4>
             <p>Experto en nutrición clínica y metabólica. Se dedica al tratamiento integral del sobrepeso, la obesidad y el control de enfermedades crónicas, como la diabetes, a través de la alimentación.</p>
           </article>
+</div>
 
-          <article className="tarjeta-pro">
+          <div className="col-12 col-md-6 col-lg-4">
+<article className="tarjeta-pro h-100">
             <div className="avatar-pro">
               <img src={ye} alt="Kanye Di West"/>
             </div>
             <h4>Kanye Di West</h4>
             <p>Especializado en salud digestiva y nutrición integrativa. Su trabajo busca restaurar el equilibrio de la microbiota intestinal y corregir hábitos alimentarios para mejorar la calidad de vida.</p>
           </article>
+</div>
         </div>
 
         <button type="button" className="btn-flecha" id="btn-sig">&#8250;</button>

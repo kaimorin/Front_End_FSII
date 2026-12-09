@@ -718,7 +718,7 @@ h1, h2 {
   position: relative;
   z-index: 2;
   font-family: 'Caveat', cursive;
-  font-size: 5rem;
+  font-size: 3.5rem;
   color: #0b4b39;
   text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.9);
   text-align: center;
@@ -738,7 +738,7 @@ h1, h2 {
   border-radius: 18px;
   width: 100%;
   max-width: 580px;
-  padding: 3rem 3.5rem 2.5rem 3.5rem;
+  padding: 2rem 1.5rem;
 }
 
 .encabezado-caja-login {
@@ -949,12 +949,12 @@ h1, h2 {
 }
 
 /* Responsive para pantallas pequeñas */
-@media (max-width: 768px) {
+@media (min-width: 769px) {
   .caja-login-exacta {
-    padding: 2rem 1.5rem;
+    padding: 3rem 3.5rem 2.5rem;
   }
   .banner-titulo-login {
-    font-size: 3.5rem;
+    font-size: 5rem;
   }
 }
 

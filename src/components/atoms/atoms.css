@@ -1,0 +1,3 @@
+/* Mobile first: estilos base = celular */
+.atom-boton { min-height: 44px; }
+.input-con-icono input { min-height: 44px; font-size: 1rem; }
